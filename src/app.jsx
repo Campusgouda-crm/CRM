@@ -5918,7 +5918,7 @@ function TijdTab({ weekuren = [], setWeekuren, periode = '*' }) {
               </div>
             ))}
           </div>
-          <p className="text-xs text-slate-500 mt-2">Samen {urenTekst(somTeam)} uur in {zichtbareWeken.length} week{zichtbareWeken.length === 1 ? '' : 'en'}.</p>
+          <p className="text-xs text-slate-500 mt-2">Samen {urenTekst(somTeam)} uur in {zichtbareWeken.length} {zichtbareWeken.length === 1 ? 'week' : 'weken'}.</p>
           <div className="overflow-x-auto mt-4">
             <table className="w-full text-sm">
               <thead className="text-left text-xs text-slate-500"><tr>
@@ -5936,7 +5936,7 @@ function TijdTab({ weekuren = [], setWeekuren, periode = '*' }) {
                 ))}
               </tbody>
             </table>
-            {perWeek.length > zichtbareWeken.length && <p className="text-xs text-slate-400 mt-2">{perWeek.length - zichtbareWeken.length} week{perWeek.length - zichtbareWeken.length === 1 ? '' : 'en'} niet apart getoond: minder dan {TIJD_MIN_INVULLERS} invullers. Die tellen ook niet mee in het totaal.</p>}
+            {perWeek.length > zichtbareWeken.length && <p className="text-xs text-slate-400 mt-2">{perWeek.length - zichtbareWeken.length} {perWeek.length - zichtbareWeken.length === 1 ? 'week' : 'weken'} niet apart getoond: minder dan {TIJD_MIN_INVULLERS} invullers. Die tellen ook niet mee in het totaal.</p>}
             <p className="text-xs text-slate-400 mt-1">Het getal achter de week is het aantal collega's dat die week invulde.</p>
           </div>
         </>}
